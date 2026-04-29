@@ -10,6 +10,11 @@
         <p><a href="{% url 'editar_concerto' concerto.id %}" class="btn">Editar este concerto</a></p>
     </article>
 
+    <form method="post" action="{% url 'apagar_concerto' concerto.id %}">
+    {% csrf_token %}
+    <button type="submit" class="btn" style="background:#c0392b;">Apagar concerto</button>
+</form>
+
     
 {% endblock %}
     
